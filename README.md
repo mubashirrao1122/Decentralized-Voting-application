@@ -433,35 +433,12 @@ copies or substantial portions of the Software.
 
 </div>
 
-## 🌐 Connect & Support
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yourprofile)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/yourhandle)
-
-### 💬 **Get Help**
-- 📧 Email: support@blockchainvoting.com
-- 💬 Discord: [Join our community](https://discord.gg/blockchain)
-- 📚 Docs: [Full documentation](https://docs.blockchainvoting.com)
-- 🐛 Issues: [Report bugs](https://github.com/yourusername/blockchain-voting/issues)
-
-### ⭐ **Show Your Support**
-If this project helped you, please consider:
-- ⭐ Starring the repository
-- 🍴 Forking for your own projects  
-- 📢 Sharing with others
-- 💝 Contributing improvements
-
----
-
 <h3 align="center">
 🛡️ Secure • 🔍 Transparent • ⚡ Efficient • 🌍 Democratic
 </h3>
 
 <p align="center">
-<i>Built with ❤️ for the future of digital democracy</i>
+<i>Built with ❤️ By Mubashir Rao for the future of digital democracy</i>
 </p>
 
 </div>
